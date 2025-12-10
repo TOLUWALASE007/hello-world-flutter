@@ -12,7 +12,14 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       home: Scaffold(
         body: Center(
-          child: Text('Hello World'),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Text('Hello World'),
+              SizedBox(height: 16),
+              Text('My First Flutter Project'),
+            ],
+          ),
         ),
       ),
     );

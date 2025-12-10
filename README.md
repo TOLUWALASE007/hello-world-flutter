@@ -1,11 +1,12 @@
 # Hello World Flutter App
 
-A basic Flutter application that displays "Hello World" centered on the screen.
+A basic Flutter application that displays "Hello World" and "My First Flutter Project" centered on the screen.
 
 ## Features
 
 - Single screen application
-- Centered "Hello World" text display
+- Centered text display with two paragraphs
+- Vertical layout using Column widget
 - Default text styling
 
 ## Requirements
@@ -56,8 +57,9 @@ flutter/
 
 The app consists of a single `main.dart` file that:
 - Creates a `MaterialApp` widget
-- Displays a `Scaffold` with a centered `Text` widget
-- Shows "Hello World" in the center of the screen
+- Displays a `Scaffold` with a centered `Column` widget
+- Shows "Hello World" and "My First Flutter Project" vertically stacked in the center of the screen
+- Uses `SizedBox` for spacing between text elements
 
 ## Development
 
